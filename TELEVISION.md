@@ -684,7 +684,7 @@
 | NTN24 América | [youtube](https://www.youtube.com/channel/UCEJs1fTF3KszRJGxJY14VrA/live) | [web](https://www.ntn24.com/en-vivo/) | [logo](https://graph.facebook.com/NTN24/picture?width=200&height=200) | NTN24.TV | EMB |
 | Canal 6 Multimedios México | [m3u8](https://mdstrm.com/live-stream-playlist/57b4dbf5dbbfc8f16bb63ce1.m3u8) | [web](https://www.multimediostv.com/en-vivo/monterrey) | [logo](https://graph.facebook.com/multimediostv/picture?width=200&height=200) | - | - |
 | Milenio México | [youtube](https://www.youtube.com/channel/UCFxHplbcoJK9m70c4VyTIxg/live) | [web](https://www.milenio.com/mileniotv) | [logo](https://graph.facebook.com/MilenioDiario/picture?width=200&height=200) | - | EMB |
-| El Financiero México | [stream](https://geo.dailymotion.com/player/x90qe0k.html?video=x90qe0k) | [web](https://www.elfinanciero.com.mx/tv) | [logo](https://pbs.twimg.com/profile_images/1847384662064451586/j-fU1hAJ_200x200.jpg) | - | EXTA,EMB |
+| El Financiero México | [stream](https://geo.dailymotion.com/player/x90qe0k.html?video=x90qe0k) | [web](https://www.elfinanciero.com.mx/tv) | [logo](https://pbs.twimg.com/profile_images/1847384662064451586/j-fU1hAJ_200x200.jpg) | - | EMB,EXTB |
 | Excélsior México | [youtube](https://www.youtube.com/channel/UCevif8Yk47cJKrq4-0EmwIA/live) | [web](https://www.excelsior.com.mx/tv) | [logo](https://graph.facebook.com/ExcelsiorMex/picture?width=200&height=200) | - | EMB |
 | N+ México | - | [web](https://www.nmas.com.mx/en-vivo/?canal=noticieros) | [logo](https://graph.facebook.com/nmas.com.mx/picture?width=200&height=200) | - | EXTA |
 | N+ Foro México | - | [web](https://www.nmas.com.mx/en-vivo/?canal=forotv) | [logo](https://pbs.twimg.com/profile_images/1834645317901320192/YOxivfL1_200x200.jpg) | - | EXTA |
