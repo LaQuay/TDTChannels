@@ -482,7 +482,7 @@
 | Onda Valencia | [m3u8](https://cloudvideo.servers10.com:8081/8116/index.m3u8) | [web](https://www.ondavalencia.es/en-directo/onda-valencia-tv) | [logo](https://yt3.googleusercontent.com/aAS5uJNDnPz53xkeUbZ_1NaV8TJv35qhoFcmmE9UgIkpquYpNUOP6bRLwcB5WUcznnQdubdO=s200) | - | - |
 | Une Vinalopó | [m3u8](https://streamingtvi.gestec-video.com/hls/unesd.m3u8) | [web](https://www.unevinalopo.es/directo/) | [logo](https://graph.facebook.com/UneVinalopo/picture?width=200&height=200) | - | NONAV |
 | Enguera TV | [stream](https://player.twitch.tv/?channel=engueratv&parent=play.tdtchannels.com) | [web](https://www.enguera.es/content/enguera-tv) | [logo](https://graph.facebook.com/engueratelevision/picture?width=200&height=200) | - | EMB,EVT |
-| 33TV | [m3u8](https://limited43.todostreaming.es/live/simbana-livestream.m3u8) | [web](https://33tv.es) | [logo](https://graph.facebook.com/33Television/picture?width=200&height=200) | - | - |
+| 33TV | [m3u8](https://video.latinostv.es/hls/live/33tv.m3u8) | [web](https://33tv.es) | [logo](https://graph.facebook.com/33Television/picture?width=200&height=200) | - | - |
 | Corts Valencianes | [m3u8](https://streamserver3.seneca.tv/cval_live/cdn_enc_3/master.m3u8) | [web](https://mediateca.cortsvalencianes.es/library/lives/) | [logo](https://graph.facebook.com/cortsval/picture?width=200&height=200) | - | EVT |
 | Generalitat Valenciana | [youtube](https://www.youtube.com/channel/UC7K6JEaXU--Ky356DgE1m-Q/live) | [web](https://www.gva.es) | [logo](https://graph.facebook.com/generalitatvalenciana/picture?width=200&height=200) | - | EMB,EVT |
 
