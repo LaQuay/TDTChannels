@@ -1030,7 +1030,7 @@
 | esRadio Murcia | [stream](https://sonic.mediatelekom.net/8274/stream) | [web](https://www.esradiomurcia.es) | [logo](https://pbs.twimg.com/profile_images/705511311405420544/tpOaTsmx_200x200.jpg) | - | - |
 | Europa FM Murcia | [m3u8](https://radio-atres-live.ondacero.es/api/livestream-redirect/EFM_MURCIAAAC.m3u8) | [web](https://www.europafm.com/frecuencias/murcia/) | [logo](https://graph.facebook.com/tueuropafm/picture?width=200&height=200) | - | - |
 | Frecuencia Murcia Intereconomía | [stream](https://eu1.lhdserver.es:9153/stream) | [web](https://www.frecuenciamurcia.es) | [logo](https://pbs.twimg.com/profile_images/1709232156000636928/EqMZDB9e_200x200.jpg) | - | - |
-| Wifon FM | [stream](https://betelgeuse.nucast.co.uk:8044/wifonfm) | [web](https://wifonfm.es/streaming) | [logo](https://graph.facebook.com/wifonfm/picture?width=200&height=200) | - | - |
+| Wifon FM | [stream](https://betelgeuse.nucast.co.uk:8044/wifonfm) | [web](https://wifonfm.es) | [logo](https://graph.facebook.com/wifonfm/picture?width=200&height=200) | - | - |
 | Onda Cieza | [stream](https://sonic.mediatelekom.net/8436/stream) | [web](https://www.ondacieza.com) | [logo](https://pbs.twimg.com/profile_images/654189936971771904/1y9jkZJ-_200x200.jpg) | - | - |
 | Metropólitan Radio | [stream](https://sonic.mediatelekom.net/8012/stream) | [web](https://metropolitan.radio) | [logo](https://pbs.twimg.com/profile_images/1435351436523626507/lBjfSU1K_200x200.jpg) | - | - |
 | Radio Compañía | [stream](https://sonic.mediatelekom.net/8276/stream) | [web](https://radiomolina.com/escuchanos-en-directo/) | [logo](https://graph.facebook.com/radiomolina/picture?width=200&height=200) | - | - |
