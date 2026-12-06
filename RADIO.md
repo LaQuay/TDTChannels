@@ -331,7 +331,7 @@
 | Q FM | [stream](https://securestreams4.autopo.st:1889/stream) | [web](https://www.qmusica.com/es) | [logo](https://graph.facebook.com/qmusica/picture?width=200&height=200) | - | - |
 | Canal 4 Tenerife | [stream](https://panel5.soydigital.fm/8024/live) | [web](https://www.canal4tenerife.tv/radio/) | [logo](https://graph.facebook.com/CANAL4TENERIFE/picture?width=200&height=200) | - | - |
 | Rumberos FM | [stream](https://str1.mediatelekom.net:9952/live) | [web](https://www.radiorumberosfm.com) | [logo](https://pbs.twimg.com/profile_images/589410759173660672/h6ajWfi4_200x200.png) | RumberosFM.Radio | - |
-| Radio Mogán | [stream](https://streaming.elitecomunicacion.cloud:8334/stream) | [web](https://www.mogan.es/45-radio-television-de-mogan/3295-escuchar-radio-mogan-en-directo) | [logo](https://graph.facebook.com/AyuntamientodeMogan/picture?width=200&height=200) | - | - |
+| Radio Mogán | [stream](https://streaming.elitecomunicacion.cloud:8334/stream) | [web](https://mogan.es/es/radio-televisi%C3%B3n-de-mogan) | [logo](https://graph.facebook.com/AyuntamientodeMogan/picture?width=200&height=200) | - | - |
 | Atlántico Radio | [stream](https://streaming.atlanticoradio.es/atlanticoradio) | [web](https://www.atlanticoradio.com) | [logo](https://pbs.twimg.com/profile_images/1672239769626066947/UNKgVm5I_200x200.png) | - | - |
 | Inolvidable FM | [stream](https://uk1.streamingpulse.com/ssl/inolvidablefm) | [web](https://inolvidablefm.es) | [logo](https://graph.facebook.com/inolvidablefmradio/picture?width=200&height=200) | - | - |
 | La Diez Radio | [stream](https://panel5.soydigital.fm/8030/stream) | [web](https://www.ladiez.es) | [logo](https://graph.facebook.com/ladiezradio/picture?width=200&height=200) | - | - |
