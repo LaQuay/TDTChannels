@@ -1010,6 +1010,7 @@
 | - | - | - | - | - | - |
 | Radio Nacional Murcia | [stream](https://dispatcher.rndfnk.com/crtve/rne1/mur/mp3/high) | [web](https://www.rtve.es/play/audios/programa/rne_mur-live/3893550/) | [logo](https://graph.facebook.com/radionacionalrne/picture?width=200&height=200) | RNE.Radio | - |
 | Radio 5 Murcia | [stream](https://dispatcher.rndfnk.com/crtve/rne5/mur/mp3/high) | [web](https://www.rtve.es/play/audios/programa/rne5_mur-live/3894785/) | [logo](https://pbs.twimg.com/profile_images/2116820353640964096/JDGVKMUL_200x200.jpg) | RNE5.Radio | - |
+| Radio Marca Murcia | [stream](https://sonic.mediatelekom.net/8618/stream) | [web](https://rmarcamurcia.com/) | [logo](https://pbs.twimg.com/profile_images/1593241322961264646/_bW3dqas_200x200.jpg) | - | - |
 | SER Arco Norte | [mp3](https://playerservices.streamtheworld.com/api/livestream-redirect/SER_ARCO_NORTE.mp3) | [web](https://cadenaser.com/ser-arco-norte/) | [logo](https://graph.facebook.com/SerArcoNorte/picture?width=200&height=200) | S_ArcoNorte.Radio | - |
 | SER Cartagena | [mp3](https://playerservices.streamtheworld.com/api/livestream-redirect/SER_CARTAGENA.mp3) | [web](https://cadenaser.com/radio-cartagena/) | [logo](https://graph.facebook.com/RadioCartagena/picture?width=200&height=200) | S_Cartagena.Radio | - |
 | SER Lorca | [mp3](https://playerservices.streamtheworld.com/api/livestream-redirect/SER_LORCA.mp3) | [web](https://cadenaser.com/radio-lorca/) | [logo](https://graph.facebook.com/serlorca/picture?width=200&height=200) | S_Lorca.Radio | - |
@@ -1035,7 +1036,6 @@
 | Metropólitan Radio | [stream](https://sonic.mediatelekom.net/8012/stream) | [web](https://metropolitan.radio) | [logo](https://pbs.twimg.com/profile_images/1435351436523626507/lBjfSU1K_200x200.jpg) | - | - |
 | Radio Compañía | [stream](https://sonic.mediatelekom.net/8276/stream) | [web](https://radiomolina.com/escuchanos-en-directo/) | [logo](https://graph.facebook.com/radiomolina/picture?width=200&height=200) | - | - |
 | Yecla Media Radio | [stream](https://emision.yeclamedia.com:8080/emision) | [web](https://yeclamedia.com/radio/) | [logo](https://graph.facebook.com/Yeclamedia/picture?width=200&height=200) | - | - |
-| Radio Calasparra | [stream](http://84.232.12.14:8000/RadioCalasparra) | [web](https://www.radiocalasparra.es) | [logo](https://www.radiocalasparra.es/wp-content/uploads/2024/06/logo-radio-calasparra-e1718630159516.png) | - | - |
 | Caravaca Radio | [stream](http://84.232.12.14:8000/caravacaradio) | [web](https://www.caravacaradio.com) | [logo](https://graph.facebook.com/CARAVACARADIO/picture?width=200&height=200) | - | - |
 | Inter Radio | [stream](https://sonic.mediatelekom.net/8460/stream) | [web](https://lainter.es) | [logo](https://graph.facebook.com/LaInter.es/picture?width=200&height=200) | - | - |
 | La Jungla Yecla | [stream](https://streaming12.elitecomunicacion.es:8204/stream) | [web](https://www.lajunglayecla.com/en-directo/) | [logo](https://graph.facebook.com/lajunglayecla/picture?width=200&height=200) | - | - |
