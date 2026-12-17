@@ -40,6 +40,7 @@ Marc Vila, fundador de TDTChannels, fue distinguido con la mención **FiberEmpre
 
 ### Noviembre
 
+- **Computer Hoy** - [Lluís Jiménez, experto en tecnología: "Con esta app de toda la vida ves la TDT en el ordenador sin antena, y no, no es pirata"](https://computerhoy.20minutos.es/entretenimiento/lluis-jimenez-experto-tecnologia-con-esta-app-toda-vida-ves-tdt-ordenador-sin-antena-no-no-es-pirata_7062066_0.html)
 - **ADSLZone** - [La mejor app para ver la TDT en Smart TV añade La Séptima por si no la puedes ver con tu operadora](https://www.adslzone.net/noticias/streaming-tv/tdtchannels-anade-canal-septima-smart-tv/)
 
 ### Octubre
@@ -528,6 +529,8 @@ Marc Vila, fundador de TDTChannels, fue distinguido con la mención **FiberEmpre
 
 Artículos y tutoriales que se mantienen actualizados de forma continua, por lo que no se les asigna una fecha concreta.
 
+- **PC Componentes** — [Cómo sintonizar y ordenar canales en una TV Xiaomi](https://www.pccomponentes.com/blog/como-sintonizar-ordenar-canales-tv-xiaomi)
+- **El Grupo Informático** — [Cómo ver la televisión por Internet: así puedes ver miles de canales gratis](https://www.elgrupoinformatico.com/plataformas-streaming/ver-tdt-gratis-online/)
 - **Computer Hoy** — [Cómo instalar la TDT en tu móvil con TDTChannels y añadir listas de canales gratis](https://computerhoy.20minutos.es/tutoriales/como-instalar-tdtchannels-anadir-listas-canales-gratis-1231570)
 - **Computer Hoy** — [La mejor aplicación para ver la TV gratis en el móvil se actualiza con 20 nuevos canales](https://computerhoy.20minutos.es/tv/mejor-aplicacion-ver-tv-gratis-movil-actualiza-20-nuevos-canales-1324910)
 - **Computer Hoy** — [TDTChannels, la app para ver gratis la TDT en el móvil da un gran salto de calidad](https://computerhoy.20minutos.es/apps/tdtchannels-app-ver-gratis-tdt-movil-da-gran-salto-calidad-1333880)
