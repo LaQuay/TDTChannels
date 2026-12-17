@@ -409,7 +409,7 @@
 | TV Sant Cugat | [youtube](https://www.youtube.com/channel/UCoFs7RGrmWQkqU5KNNGvCjA/live) | [web](https://www.tvsantcugat.cat/cobertura/directe-tv-hd/) | [logo](https://graph.facebook.com/tvsantcugat/picture?width=200&height=200) | - | EMB |
 | 22TV Televisió de Solsona | [stream](https://player.twitch.tv/?channel=22tv_celsona&parent=play.tdtchannels.com) | [web](https://22cabletv.wordpress.com) | [logo](https://yt3.ggpht.com/ovQWWhA18AZmmjp34yMreDiMViVWDNDV4goBCru2tkA0_MClFvT-j63WIKKooNwotM9ZAlri=s200) | - | EMB |
 | Canal Parlament | - | [web](https://parlament.cat/ext/f?p=700:1) | [logo](https://graph.facebook.com/parlamentcat/picture?width=200&height=200) | - | EVT |
-| Govern de la Generalitat de Catalunya | [youtube](https://www.youtube.com/channel/UCLaqEt7ZJeqFCI2WB6XLz8w/live) | [web](https://govern.cat/gov) | [logo](https://graph.facebook.com/governcat/picture?width=200&height=200) | - | EMB,EVT |
+| Govern de la Generalitat de Catalunya | [youtube](https://www.youtube.com/channel/UCLaqEt7ZJeqFCI2WB6XLz8w/live) | [web](https://govern.cat/gov) | [logo](https://graph.facebook.com/gencat/picture?width=200&height=200) | - | EMB,EVT |
 
 ### Ceuta
 
