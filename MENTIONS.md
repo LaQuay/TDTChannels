@@ -38,6 +38,10 @@ Marc Vila, fundador de TDTChannels, fue distinguido con la mención **FiberEmpre
 
 ## 2026
 
+### Diciembre
+
+- **ADSLZone** - [La app gratis para ver la TDT en el móvil se actualiza y estrena una de sus novedades más importantes](https://www.adslzone.net/noticias/tecnologia/tdtchannels-gran-actualizacion-ver-tdt/)
+
 ### Noviembre
 
 - **Computer Hoy** - [Lluís Jiménez, experto en tecnología: "Con esta app de toda la vida ves la TDT en el ordenador sin antena, y no, no es pirata"](https://computerhoy.20minutos.es/entretenimiento/lluis-jimenez-experto-tecnologia-con-esta-app-toda-vida-ves-tdt-ordenador-sin-antena-no-no-es-pirata_7062066_0.html)
