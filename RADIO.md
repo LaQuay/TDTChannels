@@ -722,7 +722,7 @@
 | RM Requena Utiel | [stream](https://cast2.rmradio.es:8053/mira) | [web](https://rmradio.es/radios/) | [logo](https://graph.facebook.com/rmradio/picture?width=200&height=200) | - | - |
 | Radio Esport Valencia | [stream](https://streaming.radioesport914.com:58000/stream) | [web](https://radioesport914.com) | [logo](https://graph.facebook.com/radioesport914/picture?width=200&height=200) | - | - |
 | Dénia FM | [mp3](https://stream.serviciospararadios.es/listen/denia_fm/deniafm.mp3) | [web](https://marinaalta.es) | [logo](https://graph.facebook.com/deniafm92.5/picture?width=200&height=200) | - | - |
-| Torrevieja Radio | [stream](https://sonicpanel.globalstream.pro:10973/;) | [web](https://torreviejaradio.com) | [logo](https://graph.facebook.com/TorreviejaRadio107.1/picture?width=200&height=200) | - | - |
+| Torrevieja Radio | [stream](https://eu1.lhdserver.es:3031/stream) | [web](https://torreviejaradio.com) | [logo](https://graph.facebook.com/TorreviejaRadio107.1/picture?width=200&height=200) | - | - |
 | Alzira Ràdio | [mp3](https://alziraradiomob.streaming-pro.com:6172/alziraradio.mp3) | [web](https://alziraradio.com) | [logo](https://graph.facebook.com/alziraradio/picture?width=200&height=200) | - | - |
 | Play Radio Valencia | [stream](https://icecast-eu-1.cdn.enetres.net/playradio) | [web](https://playradiovalencia.es) | [logo](https://graph.facebook.com/Playradiovalencia/picture?width=200&height=200) | - | - |
 | La Jungla Radio Valencia | [mp3](https://azurasttp.es/listen/wepappnew/webappnew.mp3) | [web](https://lajunglavalencia.com) | [logo](https://pbs.twimg.com/profile_images/1471177408279728130/FhQG3Mle_200x200.jpg) | - | - |
